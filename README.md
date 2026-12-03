@@ -1,0 +1,58 @@
+<div align="center">
+
+# Makariy Ivonchik — Makary Pro (AI Systems)
+
+**Building production AI agent workflows, zero-cost Claude Code skill kits, MCP stacks, and programmatic video factories.**
+
+[![YouTube](https://img.shields.io/badge/YouTube-@MakaryProAI-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MakaryProAI)
+[![Telegram](https://img.shields.io/badge/Telegram-@MAKARYYOUTUBE-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MAKARYYOUTUBE)
+[![License](https://img.shields.io/badge/Open_Source-MIT-10B981?style=for-the-badge)](https://github.com/makpromak)
+
+</div>
+
+---
+
+## Featured Open-Source AI Systems Kits (`$0`, MIT Licensed)
+
+Every repository here is battle-tested in real production workflows and demonstrated step-by-step on [**@MakaryProAI**](https://www.youtube.com/@MakaryProAI). Star the kits you use so you get every update!
+
+| Repository | What You Get (Drop-In Ready) | Companion YouTube Breakdown |
+| :--- | :--- | :--- |
+| **[`claude-code-3-skills`](https://github.com/makpromak/claude-code-3-skills)** | **3 Production Skills (`v2.0`):** Market Research Analyst, Anti-Slop Frontend UI & **Two-Agent 10-Point Blind QA** + runnable `blind-qa-check.sh` visual gate | [3 Free Skills ($3K/mo -> $0)](https://youtu.be/hCQFGUgOTXw) · 10-Point QA System |
+| **[`claude-code-pro-stack`](https://github.com/makpromak/claude-code-pro-stack)** | **1-Command Pro Stack:** Top 5 Free Plugins (`366K+ ★`), Official Figma Remote MCP 4-step chain, Remotion 4 Motion Engine skill & 2026 Claude vs Cursor vs Codex matrix | [Top 5 Claude Code Plugins](https://youtu.be/eSdyGaYskUY) · Figma MCP · Remotion |
+| **[`claude-5-agent-debate-team`](https://github.com/makpromak/claude-5-agent-debate-team)** | **5 Parallel Subagents in Pure Markdown (`$0`):** Scout, Advocate, Skeptic Critic, Risk Veto & Synthesizer + `/debate` command & 60%+ token-routing math | [5-Agent Claude Code Debate Team](https://youtu.be/LGHCnIrlkCA) |
+| **[`ai-dev-security-kit`](https://github.com/makpromak/ai-dev-security-kit)** | **2026 Security & Portability Kit:** Runnable **Docker Sandboxes `CVE-2026-136998`** scanner, portable multi-model skills (Claude / Grok Build / Codex), Telegram Dictator + `$0` Serverless blueprints & `1.1M+ ★` repo notes | [Telegram Keynote](https://youtu.be/Q744zFkGG80) · [Grok Build & Docker CVE](https://youtu.be/zvM5pd_P22w) · [3 Free AI Repos](https://youtu.be/TiA1cDOF8M0) |
+
+---
+
+## 30-Second Quick Install (Claude Code / Cursor / Codex)
+
+```bash
+# 1. Core 3 Skills + 10-Point Blind QA Auditor
+git clone https://github.com/makpromak/claude-code-3-skills.git && bash claude-code-3-skills/install.sh
+
+# 2. 5-Agent Debate Team (/debate command)
+git clone https://github.com/makpromak/claude-5-agent-debate-team.git && bash claude-5-agent-debate-team/install.sh
+
+# 3. Top-5 Plugins, Figma MCP & Remotion Motion Stack
+git clone https://github.com/makpromak/claude-code-pro-stack.git && bash claude-code-pro-stack/install.sh
+
+# 4. Run the 60-second Docker CVE-2026-136998 Security Check
+curl -fsSL https://raw.githubusercontent.com/makpromak/ai-dev-security-kit/main/scripts/check-docker-cve-2026-136998.sh | bash
+```
+
+---
+
+## Work With Makariy Ivonchik (Custom AI Systems & Development)
+
+Need a production AI system built fast without agency bloat?
+
+- **Custom AI Agents & Claude Code / MCP Workflows** — autonomous research, CRM copilots, multi-agent QA pipelines, internal ops tools.
+- **Programmatic Video & Content Automation** — Remotion 4 render pipelines, automated Shorts/YouTube factories, multi-platform distribution.
+- **Full-Stack MVP & Rapid Product Engineering** — Next.js / TypeScript / Python production apps shipped with automated visual QA.
+
+**Direct Community & Inquiries:**
+- **Telegram:** [https://t.me/MAKARYYOUTUBE](https://t.me/MAKARYYOUTUBE) *(daily AI systems, blueprints & direct development requests)*
+- **YouTube:** [https://www.youtube.com/@MakaryProAI](https://www.youtube.com/@MakaryProAI) *(deep technical walkthroughs & zero-hype benchmarks)*
+
+*Happy building!*
