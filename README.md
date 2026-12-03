@@ -16,12 +16,12 @@
 
 Every repository here is battle-tested in real production workflows and demonstrated step-by-step on [**@MakaryProAI**](https://www.youtube.com/@MakaryProAI). Star the kits you use so you get every update!
 
-| Repository | What You Get (Drop-In Ready) | Companion YouTube Breakdown |
+| Repository | What You Get (Drop-In Ready) | Companion YouTube Deep-Dives (`10/10`) |
 | :--- | :--- | :--- |
-| **[`claude-code-3-skills`](https://github.com/makpromak/claude-code-3-skills)** | **3 Production Skills (`v2.0`):** Market Research Analyst, Anti-Slop Frontend UI & **Two-Agent 10-Point Blind QA** + runnable `blind-qa-check.sh` visual gate | [3 Free Skills ($3K/mo -> $0)](https://youtu.be/hCQFGUgOTXw) · 10-Point QA System |
-| **[`claude-code-pro-stack`](https://github.com/makpromak/claude-code-pro-stack)** | **1-Command Pro Stack:** Top 5 Free Plugins (`366K+ ★`), Official Figma Remote MCP 4-step chain, Remotion 4 Motion Engine skill & 2026 Claude vs Cursor vs Codex matrix | [Top 5 Claude Code Plugins](https://youtu.be/eSdyGaYskUY) · Figma MCP · Remotion |
-| **[`claude-5-agent-debate-team`](https://github.com/makpromak/claude-5-agent-debate-team)** | **5 Parallel Subagents in Pure Markdown (`$0`):** Scout, Advocate, Skeptic Critic, Risk Veto & Synthesizer + `/debate` command & 60%+ token-routing math | [5-Agent Claude Code Debate Team](https://youtu.be/LGHCnIrlkCA) |
-| **[`ai-dev-security-kit`](https://github.com/makpromak/ai-dev-security-kit)** | **2026 Security & Portability Kit:** Runnable **Docker Sandboxes `CVE-2026-136998`** scanner, portable multi-model skills (Claude / Grok Build / Codex), Telegram Dictator + `$0` Serverless blueprints & `1.1M+ ★` repo notes | [Telegram Keynote](https://youtu.be/Q744zFkGG80) · [Grok Build & Docker CVE](https://youtu.be/zvM5pd_P22w) · [3 Free AI Repos](https://youtu.be/TiA1cDOF8M0) |
+| **[`claude-code-3-skills`](https://github.com/makpromak/claude-code-3-skills)** | **3 Production Skills (`v2.0`):** Market Research Analyst, Anti-Slop Frontend UI & **Two-Agent 10-Point Blind QA** + runnable `blind-qa-check.sh` visual gate | [EP01 · 3 Free Skills](https://youtu.be/hCQFGUgOTXw) · [EP02 · 10-Point Blind QA](https://youtu.be/I3EN-zJ48LY) |
+| **[`claude-code-pro-stack`](https://github.com/makpromak/claude-code-pro-stack)** | **1-Command Pro Stack:** Top 5 Free Plugins (`366K+ ★`), Official Figma Remote MCP 4-step chain, Remotion 4 Motion Engine skill & 2026 Claude vs Cursor vs Codex matrix | [EP03 · Figma MCP](https://youtu.be/-ZpApfOrtoE) · [EP04 · Claude vs Cursor vs Codex](https://youtu.be/Ii4sftI4NMo) · [EP05 · Remotion 4](https://youtu.be/E05qUTlQDsE) · [EP06 · Top 5 Plugins](https://youtu.be/eSdyGaYskUY) |
+| **[`claude-5-agent-debate-team`](https://github.com/makpromak/claude-5-agent-debate-team)** | **5 Parallel Subagents in Pure Markdown (`$0`):** Scout, Advocate, Skeptic Critic, Risk Veto & Synthesizer + `/debate` command & 60%+ token-routing math | [EP07 · 5-Agent Debate Team](https://youtu.be/LGHCnIrlkCA) |
+| **[`ai-dev-security-kit`](https://github.com/makpromak/ai-dev-security-kit)** | **2026 Security & Portability Kit:** Runnable **Docker Sandboxes `CVE-2026-136998`** scanner, portable multi-model skills (Claude / Grok Build / Codex), Telegram Dictator + `$0` Serverless blueprints & `1.1M+ ★` repo notes | [EP08 · Telegram Keynote](https://youtu.be/Q744zFkGG80) · [EP09 · Grok Build & Docker CVE](https://youtu.be/zvM5pd_P22w) · [EP10 · 3 Free AI Repos](https://youtu.be/TiA1cDOF8M0) |
 
 ---
 
